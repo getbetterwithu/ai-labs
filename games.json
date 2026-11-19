@@ -23,6 +23,12 @@
       "emoji": "🎲",
       "title": "확률 · 실험실",
       "emptyText": "새 확률 실험이 곧 추가됩니다"
+    },
+    {
+      "id": "escape",
+      "emoji": "🔐",
+      "title": "방탈출 · 미션",
+      "emptyText": "새 방탈출이 곧 추가됩니다"
     }
   ],
   "games": [
@@ -73,7 +79,7 @@
     },
     {
       "id": "liar-island",
-      "column": "inquiry",
+      "column": "escape",
       "tag": "중2 · 논리와 암호 · 방탈출",
       "title": "🔐 공개 예정",
       "desc": "새 수학 방탈출이 곧 열립니다. 등대에 갇힌 모둠이 거짓말쟁이 사이에서 진실을 가려내고 암호를 풀어 금고를 여는 이야기.",
