@@ -28,7 +28,7 @@
       "id": "escape",
       "emoji": "🔐",
       "title": "방탈출 · 미션",
-      "emptyText": "새 방탈출이 곧 추가됩니다"
+      "emptyText": "뚝딱뚝딱 만드는 중입니다"
     }
   ],
   "games": [
@@ -76,15 +76,6 @@
       "desc": "자동차와 염소 세 개의 문! 도전자는 문 뒤를 모른 채 선택하고, 관전자는 실시간 투시로 지켜보는 라이브 확률 실험실.",
       "url": "https://getbetterwithu.github.io/monty-hall/",
       "cta": "쇼 무대 열기 →"
-    },
-    {
-      "id": "liar-island",
-      "column": "escape",
-      "tag": "중2 · 논리와 암호 · 방탈출",
-      "title": "🔐 공개 예정",
-      "desc": "새 수학 방탈출이 곧 열립니다. 등대에 갇힌 모둠이 거짓말쟁이 사이에서 진실을 가려내고 암호를 풀어 금고를 여는 이야기.",
-      "url": "https://getbetterwithu.github.io/game-escape-room/liar-island/",
-      "cta": "미리 보기 →"
     }
   ]
 }
