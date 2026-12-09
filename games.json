@@ -76,6 +76,15 @@
       "desc": "자동차와 염소 세 개의 문! 도전자는 문 뒤를 모른 채 선택하고, 관전자는 실시간 투시로 지켜보는 라이브 확률 실험실.",
       "url": "https://getbetterwithu.github.io/monty-hall/",
       "cta": "쇼 무대 열기 →"
+    },
+    {
+      "id": "lighthouse",
+      "column": "escape",
+      "tag": "중2 · 논리와 암호 · 방탈출",
+      "title": "🏮 등대지기의 시험",
+      "desc": "낯선 등대에서 눈을 떴다. 모둠 친구들과 함께 단서를 찾고, 문제를 풀어 이곳을 탈출하라.",
+      "url": "https://getbetterwithu.github.io/game-escape-room/lighthouse/",
+      "cta": "탈출 시작 →"
     }
   ]
 }
